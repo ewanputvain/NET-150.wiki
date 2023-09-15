@@ -1,0 +1,3 @@
+In this lab, I pinged multiple IP addresses and looked through the ICMP results on Wireshark to decipher the source and destination MAC addresses of the ping. 
+
+In this lab, I learned that when you ping an outside IP address the destination MAC address is the MAC Address of the router in your network because the ping goes to your router and your router sends it to the next address in the route created by the ARP. However when I pinged my partner's IP address, since we were on the same network and there was no router in between our workstations the ping transferred straight to my partner's computer and the destination MAC address was their MAC address.
