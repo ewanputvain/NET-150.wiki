@@ -1,0 +1,3 @@
+In this lab, we used a packet tracer to create and configure a network using PCs, switches, and a router. When creating connectivity between PC Hello and PC ping me I ran into issues that I troubleshooted by checking to make sure PC ping me's IP address was connected to the correct default gateway and found that it was not, fixing this allowed me to ping the computer. 
+
+The next thing was using a sniffer. sniffers can be found on packet tracer at the far end of end devices. when connecting a sniffer to a switch you must use cross-over wire and when connecting it to a router you must use straight-through wire. Clicking on the sniffer and hitting the GUI tab allows you to see packets that pass through that are labeled by packet type.
